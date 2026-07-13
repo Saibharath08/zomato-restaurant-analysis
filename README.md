@@ -26,11 +26,11 @@ Technologies Used
 
 Dashboard Pages
 
-Overview Dashboard
+Overview Dashboard:
 
 ![Overview Dashboard](screenshots/overview.png)
 
-Advanced Insights Dashboard
+Advanced Insights Dashboard:
 
 ![Advanced Insights Dashboard](screenshots/advanced_insights.png)
 
